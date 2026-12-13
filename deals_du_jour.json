@@ -18,7 +18,7 @@
         {
             "site": "Fnac",
             "url": "https://www.avenuedelabrique.com/go/px/121721",
-            "prix": 203.99
+            "prix": 211.82
         },
         {
             "site": "KidInn",
@@ -48,6 +48,11 @@
             "prix": 306.06
         },
         {
+            "site": "Cdiscount",
+            "url": "https://www.avenuedelabrique.com/go/px/106807",
+            "prix": 322.6
+        },
+        {
             "site": "Auchan",
             "url": "https://www.avenuedelabrique.com/go/px/132805",
             "prix": 328.89
@@ -62,7 +67,7 @@
         {
             "site": "Carrefour",
             "url": "https://www.avenuedelabrique.com/go/px/161795",
-            "prix": 200.19
+            "prix": 139.06
         },
         {
             "site": "Cdiscount",
@@ -109,7 +114,7 @@
         {
             "site": "Cdiscount",
             "url": "https://www.avenuedelabrique.com/go/px/139878",
-            "prix": 504.89
+            "prix": 504.87
         },
         {
             "site": "Auchan",
@@ -118,11 +123,6 @@
         }
     ],
     "10370": [
-        {
-            "site": "Lego",
-            "url": "https://www.avenuedelabrique.com/go/px/114035",
-            "prix": 49.99
-        },
         {
             "site": "Galaxus",
             "url": "https://www.avenuedelabrique.com/go/px/115402",
@@ -237,7 +237,7 @@
         {
             "site": "Fnac",
             "url": "https://www.avenuedelabrique.com/go/px/136659",
-            "prix": 119.7
+            "prix": 120.62
         },
         {
             "site": "KidInn",
@@ -304,7 +304,7 @@
         {
             "site": "Fnac",
             "url": "https://www.avenuedelabrique.com/go/px/147461",
-            "prix": 121.95
+            "prix": 120.74
         },
         {
             "site": "KidInn",
@@ -364,14 +364,14 @@
             "prix": 97.95
         },
         {
-            "site": "Fnac",
-            "url": "https://www.avenuedelabrique.com/go/px/148706",
-            "prix": 100.06
-        },
-        {
             "site": "KidInn",
             "url": "https://www.avenuedelabrique.com/go/px/149011",
             "prix": 102.99
+        },
+        {
+            "site": "Fnac",
+            "url": "https://www.avenuedelabrique.com/go/px/148706",
+            "prix": 104.0
         },
         {
             "site": "Lego",
@@ -574,11 +574,6 @@
     ],
     "21351": [
         {
-            "site": "Carrefour",
-            "url": "https://www.avenuedelabrique.com/go/px/156283",
-            "prix": 222.19
-        },
-        {
             "site": "Galaxus",
             "url": "https://www.avenuedelabrique.com/go/px/115707",
             "prix": 239.04
@@ -589,9 +584,14 @@
             "prix": 255.0
         },
         {
+            "site": "Carrefour",
+            "url": "https://www.avenuedelabrique.com/go/px/156283",
+            "prix": 272.95
+        },
+        {
             "site": "Auchan",
             "url": "https://www.avenuedelabrique.com/go/px/163780",
-            "prix": 287.27
+            "prix": 286.65
         },
         {
             "site": "Cdiscount",
@@ -726,23 +726,18 @@
             "prix": 53.49
         },
         {
+            "site": "Fnac",
+            "url": "https://www.avenuedelabrique.com/go/px/139654",
+            "prix": 58.57
+        },
+        {
             "site": "Auchan",
             "url": "https://www.avenuedelabrique.com/go/px/139765",
             "prix": 58.64
         },
         {
-            "site": "Fnac",
-            "url": "https://www.avenuedelabrique.com/go/px/139654",
-            "prix": 58.67
-        },
-        {
             "site": "Lego",
             "url": "https://www.avenuedelabrique.com/go/px/134512",
-            "prix": 59.99
-        },
-        {
-            "site": "Cdiscount",
-            "url": "https://www.avenuedelabrique.com/go/px/139836",
             "prix": 59.99
         },
         {
@@ -833,6 +828,11 @@
             "site": "Galaxus",
             "url": "https://www.avenuedelabrique.com/go/px/161005",
             "prix": 119.0
+        },
+        {
+            "site": "Cdiscount",
+            "url": "https://www.avenuedelabrique.com/go/px/148682",
+            "prix": 121.99
         }
     ]
 }
